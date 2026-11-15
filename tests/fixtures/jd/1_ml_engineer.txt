@@ -1,0 +1,25 @@
+Job Title: Machine Learning Engineer
+Company: TechNova Solutions
+Location: Remote
+
+We are looking for an ML Engineer.
+Experience: 0-2 years.
+
+Required Skills:
+- Python
+- Machine Learning
+- SQL
+- PyTorch
+
+Preferred Skills:
+- AWS
+- Docker
+
+Responsibilities:
+- Build ML models
+- Clean data
+- Collaborate with engineering teams
+
+Qualifications:
+- Bachelor's degree in Computer Science
+- AWS Certified Machine Learning Specialty (Preferred)

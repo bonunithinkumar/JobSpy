@@ -1,0 +1,19 @@
+Role: Data Scientist
+Company: Initech
+
+No explicit experience required.
+Fresh graduates welcome.
+
+Must have:
+- Python
+- R
+- Statistical Modeling
+
+Bonus:
+- Tableau
+
+Responsibilities:
+- Build predictive models
+- Present findings to stakeholders
+
+No specific degree mentioned.

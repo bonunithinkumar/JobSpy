@@ -1,0 +1,22 @@
+Job Title: Software Engineer
+Company: Globex Corp
+Location: New York, NY
+Type: Full-time
+
+We are looking for a Software Engineer with at least 2 years of experience.
+Hybrid working model (3 days in office).
+
+Mandatory skills:
+- Java
+- Spring Boot
+- MySQL
+
+Nice to have:
+- React
+- Typescript
+
+Responsibilities:
+- Develop APIs
+- Optimize queries
+
+Education: B.S. in CS or related.

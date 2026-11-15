@@ -1,0 +1,136 @@
+%----------------------------------------------------------------------------------------
+% RESUME - NITHIN KUMAR BONU - AI/ML INTERN (Scyverge) - ONE PAGE
+% Single-column, plain-text-extractable, ATS-safe layout
+%----------------------------------------------------------------------------------------
+
+\documentclass[10pt, a4paper]{article}
+
+\usepackage[top=0.45in, bottom=0.4in, left=0.55in, right=0.55in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{parskip}
+
+% Make PDF text copy/paste and ATS parsing clean
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{colorlinks=false, hidelinks, pdftitle={Nithin Kumar Bonu - AI/ML Intern}, pdfauthor={Nithin Kumar Bonu}}
+
+\titleformat{\section}
+  {\large\bfseries\uppercase}{}{0em}{}
+  [\vspace{-2pt}\hrule\vspace{4pt}]
+\titlespacing{\section}{0pt}{11pt}{3pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2.5pt}
+\setlist[itemize]{noitemsep, topsep=2pt, leftmargin=1.3em}
+
+\begin{document}
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+% HEADER
+%----------------------------------------------------------------------------------------
+
+\begin{center}
+{\Huge \textbf{Nithin Kumar Bonu}}\\[2pt]
+{\large \textbf{AI/ML Intern | Python, Machine Learning, Data Science}}\\[4pt]
+\small
++91-9966199445 \;|\; Visakhapatnam, India \;|\;
+\href{mailto:nithinkumarbonu@email.com}{nithinkumarbonu@email.com}\\[1pt]
+\href{https://linkedin.com/in/bonunithinkumar}{linkedin.com/in/bonunithinkumar} \;|\;
+\href{https://github.com/bonunithinkumar}{github.com/bonunithinkumar}
+\end{center}
+
+%----------------------------------------------------------------------------------------
+% SUMMARY
+%----------------------------------------------------------------------------------------
+
+\section{Summary}
+
+Computer Science and Data Science undergraduate (B.Tech, 2027) seeking an AI/ML Intern role. Hands-on with Python, Scikit-learn and XGBoost for data preprocessing, model training and evaluation, and experienced in integrating ML and LLM models into applications through REST APIs. Completed an AI Developer Internship and built three end-to-end AI/ML projects. Eager to learn new technologies and work on practical AI projects.
+
+%----------------------------------------------------------------------------------------
+% TECHNICAL SKILLS
+%----------------------------------------------------------------------------------------
+
+\section{Technical Skills}
+
+\textbf{Programming:} Python, SQL, JavaScript\\
+\textbf{Machine Learning:} Data Preprocessing, Model Training \& Evaluation, Scikit-learn, XGBoost, SHAP\\
+\textbf{Data Analysis:} NumPy, Pandas, Data Cleaning, Exploratory Data Analysis\\
+\textbf{AI / LLM:} LLM Integration, Retrieval-Augmented Generation (RAG), LangChain, FAISS, Vector Search\\
+\textbf{APIs \& Backend:} REST APIs, FastAPI, Node.js, JWT, Celery; PostgreSQL, MongoDB, Redis\\
+\textbf{Tools \& Frontend:} Git, GitHub, Docker; React, HTML, CSS
+
+%----------------------------------------------------------------------------------------
+% EDUCATION
+%----------------------------------------------------------------------------------------
+
+\section{Education}
+
+\textbf{Vignan's Institute of Information Technology} \hfill 2023 -- 2027 (Expected)\\
+B.Tech in Computer Science and Data Science \hfill CGPA: 8.18/10
+
+%----------------------------------------------------------------------------------------
+% EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\section{Experience}
+
+\textbf{AI Developer Intern}, \textit{Symbiosis Technologies} \hfill May 2026 -- Jul 2026
+\begin{itemize}
+\item Collaborated with a team of \textbf{7 developers} to build a microservices-based AI video processing platform, developing and testing AI-driven features with \textbf{Git} version control.
+\item Developed an \textbf{LLM-powered transcript summarization service} and integrated the AI model into the application through \textbf{REST APIs} built with \textbf{FastAPI}.
+\item Implemented asynchronous processing with \textbf{Celery and Redis}, stored data in \textbf{MongoDB}, and containerized services with \textbf{Docker}.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+% PROJECTS
+%----------------------------------------------------------------------------------------
+
+\section{Projects}
+
+\textbf{CredSense -- AI Credit Risk Prediction (Machine Learning)} \hfill
+\href{https://credsense-ai.vercel.app/}{Live Demo} \;|\;
+\href{https://github.com/bonunithinkumar/CreditSense-AI}{GitHub}\\
+\textit{Python, Pandas, NumPy, Scikit-learn, XGBoost, SHAP, FastAPI, PostgreSQL, React}
+\begin{itemize}
+\item Built an end-to-end credit risk prediction system by cleaning, preprocessing and analysing \textbf{150K+ borrower records}, then training and evaluating an \textbf{XGBoost} model that achieved \textbf{0.85 AUC-ROC} on imbalanced lending data.
+\item Applied \textbf{SHAP} for model explainability to identify factors influencing individual predictions.
+\item Integrated the model into a web application using a \textbf{FastAPI} REST backend with PostgreSQL, JWT authentication and a React frontend.
+\end{itemize}
+
+\vspace{3pt}
+\textbf{ContextIQ -- RAG-based Document Assistant (LLM Application)} \hfill
+\href{https://github.com/bonunithinkumar/ContextIQ}{GitHub}\\
+\textit{Python, RAG, FAISS, LangChain}
+\begin{itemize}
+\item Built a Retrieval-Augmented Generation (RAG) application that answers questions over custom PDF documents.
+\item Implemented the full pipeline: document parsing, embedding generation, vector search with \textbf{FAISS}, and LLM response generation using \textbf{LangChain}.
+\end{itemize}
+
+\vspace{3pt}
+\textbf{AI Video Synopsis (LLM Application)} \hfill
+\href{https://github.com/bonunithinkumar/Ai-Engine}{GitHub}\\
+\textit{Python, FastAPI, LLMs, MongoDB, Docker, Redis, Celery}
+\begin{itemize}
+\item Built an LLM-powered service that converts long video transcripts into structured JSON summaries, exposed through a \textbf{FastAPI} REST API.
+\item Designed transcript chunking and token-counting logic to process long inputs within LLM context limits, with asynchronous Redis and Celery workflows.
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+% CERTIFICATIONS & ACHIEVEMENTS
+%----------------------------------------------------------------------------------------
+
+\section{Certifications \& Achievements}
+
+\begin{itemize}
+\item Oracle AI Foundations Associate -- Oracle \;|\; Python for Data Science -- NPTEL, IIT Madras
+\item Solved \textbf{280+ problems on LeetCode}, showing consistent Data Structures and Algorithms practice.
+\end{itemize}
+
+\end{document}

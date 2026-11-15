@@ -1,0 +1,92 @@
+# Environment & Secrets (NEVER commit credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Database & Local Data
+data/*.db
+data/*.db*
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
+data/jobspy.db
+data/resumes/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+jobspy.db
+
+# User uploads
+data/uploads/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+env/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# LaTeX Output & Compiler Cache
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.log
+*.toc
+*.out
+data/resumes/*.pdf
+data/resumes/*.aux
+data/resumes/*.log
+data/resumes/*.out
+
+# Operating System & IDE
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary / Scratch Files
+scratch/
+*.tmp

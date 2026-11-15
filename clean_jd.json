@@ -1,0 +1,48 @@
+{
+  "job_title": "Machine Learning Engineer",
+  "company_name": "TechNova Solutions",
+  "location": "Remote",
+  "remote_status": "remote",
+  "employment_type": null,
+  "experience_min_years": 0.0,
+  "experience_max_years": 2.0,
+  "required_skills": [
+    "Python",
+    "Machine Learning",
+    "SQL",
+    "PyTorch"
+  ],
+  "preferred_skills": [
+    "AWS",
+    "Docker"
+  ],
+  "responsibilities": [
+    "Build ML models",
+    "Clean data",
+    "Collaborate with engineering teams"
+  ],
+  "qualifications": [
+    "Bachelor's degree in Computer Science"
+  ],
+  "education_requirements": [
+    "Bachelor's degree in Computer Science"
+  ],
+  "certifications": [
+    "AWS Certified Machine Learning Specialty"
+  ],
+  "domain": "Machine Learning",
+  "keywords": [
+    "machine learning",
+    "python",
+    "sql",
+    "pytorch",
+    "aws",
+    "docker",
+    "ml models",
+    "data cleaning",
+    "engineering collaboration",
+    "bachelor's degree",
+    "aws certified machine learning specialty"
+  ],
+  "other_requirements": []
+}
